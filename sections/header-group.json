@@ -17,7 +17,7 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Small Business Saturday - Free shipping on all orders with code SMALL28",
+            "text": "Holiday Special! 20% off full priced items on orders over $35 - Discount applied automatically at checkout",
             "link": ""
           }
         },
@@ -34,7 +34,6 @@
         "announcement-bar-0",
         "announcement_LjP34M"
       ],
-      "disabled": true,
       "settings": {
         "color_scheme": "scheme-3",
         "show_line_separator": true,
