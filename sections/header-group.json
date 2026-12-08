@@ -16,6 +16,7 @@
       "blocks": {
         "announcement-bar-0": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "Holiday Special! 20% off full priced items on orders over $35 - Discount applied automatically at checkout",
             "link": ""
@@ -23,9 +24,8 @@
         },
         "announcement_LjP34M": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "text": "LAST DAY to order for Christmas Delivery!",
+            "text": "Order by Friday, December 11 for Christmas Delivery!",
             "link": ""
           }
         }
@@ -34,7 +34,6 @@
         "announcement-bar-0",
         "announcement_LjP34M"
       ],
-      "disabled": true,
       "settings": {
         "color_scheme": "scheme-3",
         "show_line_separator": true,
