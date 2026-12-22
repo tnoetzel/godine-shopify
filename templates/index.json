@@ -357,6 +357,7 @@
     },
     "featured_blog_n6yFHt": {
       "type": "featured-blog",
+      "disabled": true,
       "settings": {
         "heading": "Upcoming Author Events",
         "heading_size": "h1",
